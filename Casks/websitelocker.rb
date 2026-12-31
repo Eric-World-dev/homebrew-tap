@@ -12,12 +12,10 @@ cask "websitelocker" do
     regex(/"version"\s*:\s*"(\d+(?:\.\d+)+)"/i)
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
-  auto_updates true
   app "WebSiteLocker.app"
 
-  zap trash: [
-    "~/Library/Application Support/WebSiteLocker",
-  ]
+  zap trash: "~/Library/Application Support/WebSiteLocker"
 end
