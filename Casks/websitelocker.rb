@@ -1,6 +1,6 @@
 cask "websitelocker" do
-  version "2.1.5"
-  sha256 "1de1599b41938d623b6a2a3a8e465545727048cbe7a637161657d16dd098b861"
+  version "2.1.8"
+  sha256 "562db2cd6f5ce96e2332b824eb56d3688adccf740bdb3a219ea2f66c746d7418"
 
   url "https://websitelocker.app/download/websitelocker-macos.dmg"
   name "WebSite Locker"
